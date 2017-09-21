@@ -194,7 +194,7 @@ return array(
 ```
 
 ## Building your own
-This, obviously has to be possible. And it is. You're able to supply a custom Resolver, as long as it implements the [AssetManager\Resolver\ResolverInterface](https://github.com/wshafer/AssetManager/blob/master/src/AssetManager/Resolver/ResolverInterface.php). You'll be able to supply it by creating a service and setting a priority. Here's an example:
+This, obviously has to be possible. And it is. You're able to supply a custom Resolver, as long as it implements the [AssetManager\Resolver\ResolverInterface](https://github.com/wshafer/assetmanager-core/blob/master/src/AssetManager/Resolver/ResolverInterface.php). You'll be able to supply it by creating a service and setting a priority. Here's an example:
 
 ```php
 <?php

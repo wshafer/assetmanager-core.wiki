@@ -2,7 +2,7 @@ Because of the amount of questions I've been getting over IRC and github issues,
 
 __Q: Why do filters not work out of the box?__
 
-_A: I've actually dedicated a complete section to this in the wiki. You can find it [here](https://github.com/wshafer/AssetManager/wiki/Filters) under "Missing filters"._
+_A: I've actually dedicated a complete section to this in the wiki. You can find it [here](https://github.com/wshafer/assetmanager-core/wiki/Filters) under "Missing filters"._
 
 ---
 
@@ -16,13 +16,13 @@ _**Note:** If no alias was supplied (like with paths / prioritized paths) then t
 
 __Q: How do I add parameters to filters?__
 
-_A: You can modify a filter in whatever way you like by just specifying a "service" in stead of a "filter". This way you get to return a filter, which has been instantiated by you. Take a look at the [filters entry in the wiki](https://github.com/wshafer/AssetManager/wiki/Filters) at the bottom of the page (services)._
+_A: You can modify a filter in whatever way you like by just specifying a "service" in stead of a "filter". This way you get to return a filter, which has been instantiated by you. Take a look at the [filters entry in the wiki](https://github.com/wshafer/assetmanager-core/wiki/Filters) at the bottom of the page (services)._
 
 ---
 <a name="performance-and-404" />
 __Q: Isn't using the AssetManager bad for performance?__
 
-_A: Out of the box, yes. You'll have to apply caching to make sure that the resolved assets will be served a lot faster on the second request. Using the [FilePath](https://github.com/wshafer/AssetManager/wiki/Caching#wiki-filepath) cache is recommended. Also, please note that the AssetManager is **not** run on every request. It's **only triggered on a 404** and will not try to resolve to an asset on every request. This approach has been chosen to make sure that this module is also safe to use in production environments._
+_A: Out of the box, yes. You'll have to apply caching to make sure that the resolved assets will be served a lot faster on the second request. Using the [FilePath](https://github.com/wshafer/assetmanager-core/wiki/Caching#wiki-filepath) cache is recommended. Also, please note that the AssetManager is **not** run on every request. It's **only triggered on a 404** and will not try to resolve to an asset on every request. This approach has been chosen to make sure that this module is also safe to use in production environments._
 
 ---
 <a name="naming-conflicts" />

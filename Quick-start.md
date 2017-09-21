@@ -87,4 +87,4 @@ That's it! You can now add your CSS file in your `module/Application/view/layout
 Enjoy! You can now build your modules to ship any images, js or generally assets!
 
 ## Next up
-Now that you have a nice working example, it's time to move on to [caching](https://github.com/wshafer/AssetManager/wiki/Caching) and [check out the other wiki pages](https://github.com/wshafer/AssetManager/wiki) as well. Happy coding!
+Now that you have a nice working example, it's time to move on to [caching](https://github.com/wshafer/assetmanager-core/wiki/Caching) and [check out the other wiki pages](https://github.com/wshafer/assetmanager-core/wiki) as well. Happy coding!
