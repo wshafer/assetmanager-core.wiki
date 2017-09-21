@@ -1,7 +1,7 @@
 Welcome to the AssetManager wiki!
 
 ### Jump to:
-* [Quick start](https://github.com/wshafer/assetmanager-core/wiki/Quick-start)
+* [Quick start (Zend Framework)](https://github.com/wshafer/assetmanager-core/wiki/Quick-Start-(Zend-Framework))
 * [Resolvers](https://github.com/wshafer/assetmanager-core/wiki/Resolvers)
 * [Caching](https://github.com/wshafer/assetmanager-core/wiki/Caching)
 * [Filters](https://github.com/wshafer/assetmanager-core/wiki/Filters)
