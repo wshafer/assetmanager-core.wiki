@@ -3,8 +3,7 @@ Caching is a very important part of this module. Without caching, you're going t
 This page assumes that you've taken a look at the quick start, and that you're already serving a basic asset.
 
 ***
-<a name="caching-assets" />
-## Caching assets
+## Caching assets  
 Specifying to which assets the caching types apply is done with the `key` for the array entry. There's a `default` key, which is the `default` and there's an option to add specific assets, being the `exception`.
 
 ```php
@@ -22,12 +21,12 @@ return array(
     ),
 );
 ```
-<a name="caching-types" />
+
 ## Caching types
 This module is largely based on [assetic](https://github.com/kriswallsmith/assetic). That being said, it's possible to use any of the [default caching methods supplied by assetic.](https://github.com/kriswallsmith/assetic/tree/master/src/Assetic/Cache)
 
 AssetManager also suplies another caching method to store files the way you retrieved them. I will be covering all caching types.
-<a name="apc" />
+
 ### APC
 [APC](http://php.net/manual/en/book.apc.php) is a well known opcode cache. I will therefor not explain in detail what it does. If you do wish to find out what it does, I recommend taking a look at the [documentation](http://php.net/manual/en/book.apc.php).
 
@@ -80,7 +79,7 @@ return array(
     ),
 );
 ```
-<a name="filesystem" />
+
 ### FileSystem
 The filesystem cache essentially takes the file, creates a "cache hash" and then stores the file in a directory specified by you. Nothing special about it, and the example can be seen here:
 
@@ -99,7 +98,7 @@ return array(
     ),
 );
 ```
-<a name="filepath" />
+
 ### FilePath
 The FilePath cache is essentially the same as the Filesystem cache. The main difference is that the Filesystem cache adapter serves the cache files using their hashes (check for cache existence and track modification date) thus every time going through PHP, whereas the FilePath just copies the original files (after applying the filters and combining the collections) to the specified directory just once. This allows you to serve the file statically. So the behavior of Filesystem is most suitable for development purposes while FilePath would be a better fit for production.
 
@@ -119,11 +118,7 @@ return array(
     ),
 );
 ```
-<a name="notes" />
-## Notes
-* It is possible to set the `cache` type in three ways. First is `FilePath`, second is `FilePathCache` and the third is any instance of Assetic\Asset\Cache, which allows you to create your custom cachers.
 
-<a name="zendcacheadapter" />
 ### ZendCacheAdapter
 The Zend Cache Adapter wraps up a configured Zend Cache instance for use with Asset Manager.  This allows you to use any cache provider currently supplied by Zend Cache.  To use the Zend Cache Adapter you will need to wrap your currently configured Zend Cache through the provided wrapper and define this as a ZF2 service.
 
@@ -181,7 +176,6 @@ return array(
 );
 ```
 
-<a name="custom" />
 ### Custom
 You can also build and use your own custom strategy.  Start by simply implementing the Assetic\Cache\CacheInterface in your cache provider then define that service (or invokable) in the Asset Managers configuration.
 
@@ -199,3 +193,6 @@ return array(
     ),
 );
 ```
+
+### Notes
+* It is possible to set the `cache` type in three ways. First is `FilePath`, second is `FilePathCache` and the third is any instance of Assetic\Asset\Cache, which allows you to create your custom cachers.
