@@ -65,5 +65,6 @@ To fix this you'll want to update this to point at the actual .less extension:
 ```
 
 Other minor BC breaks to note:
-    * MimeType now based off of requested file extension instead of the source files.
-    * Systems umask will no longer be overwritten when using file caches.
+
+⋅⋅* MimeType now based off of requested file extension instead of the source files.
+⋅⋅* Systems umask will no longer be overwritten when using file caches.
