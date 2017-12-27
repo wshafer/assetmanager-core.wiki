@@ -10,7 +10,7 @@ Locate the following
 Change this to read:
 ```
     "require" {
-        "wshafer/assetmanager" : "2.0.0-beta"
+        "wshafer/assetmanager" : "2.0.0-beta2"
     }
 ```
 
