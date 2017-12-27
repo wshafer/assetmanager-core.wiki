@@ -17,7 +17,7 @@ Change this to read:
 Next run a `composer update` and you should be all set to go.
 
 
-[BC BREAKS]
+#BC BREAKS
 There is one backwards compatibility break that you should be aware of.  In version 1 you could set the filters on the extension of the target asset.  This is no longer the case.  Filters are now applied based on the source files extension.
 
 Here's what an extension filter might look like in V1:
