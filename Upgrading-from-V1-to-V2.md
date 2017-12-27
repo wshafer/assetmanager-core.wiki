@@ -25,10 +25,8 @@ Here's what an extension filter might look like in V1:
 ```
     'asset_manager' => [
         'resolver_configs' => [
-            'private_collections' => [
-                'assets/less.css' => [
-                    __DIR__.'/../../assets/less.less',
-                ],
+            'map' => [
+                'assets/less.css' => __DIR__.'/../../assets/less.less',
             ],
         ],
 
@@ -47,10 +45,8 @@ To fix this you'll want to update this to point at the actual .less extension:
 ```
     'asset_manager' => [
         'resolver_configs' => [
-            'private_collections' => [
-                'assets/less.css' => [
-                    __DIR__.'/../../assets/less.less',
-                ],
+            'map' => [
+                'assets/less.css' => __DIR__.'/../../assets/less.less',
             ],
         ],
 
